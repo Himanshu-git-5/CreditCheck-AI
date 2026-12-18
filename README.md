@@ -2,7 +2,7 @@
 
 A machine learning web app that predicts whether a loan application is likely to be approved, built with scikit-learn and Streamlit.
 
-**🔗 Live demo:** https://YOUR-APP-NAME.streamlit.app
+**🔗 Live demo:** [https://creditcheck-ai-apppytfdb7epvozscdxxnvu.streamlit.app/](https://creditcheck-ai-apppytfdb7epvozscdxxnvu.streamlit.app/)
 
 ## Overview
 
